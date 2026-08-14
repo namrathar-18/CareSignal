@@ -1,0 +1,14 @@
+{
+  "best_model_name": "Voting (LR + RF + XGB)",
+  "feature_columns": [
+    "Pregnancies",
+    "Glucose",
+    "BloodPressure",
+    "SkinThickness",
+    "Insulin",
+    "BMI",
+    "DiabetesPedigreeFunction",
+    "Age"
+  ],
+  "trained_rows": 768
+}

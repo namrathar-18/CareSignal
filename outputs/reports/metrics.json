@@ -1,0 +1,77 @@
+{
+  "Baseline (Decision Tree)": {
+    "accuracy": 0.6883116883116883,
+    "precision": 0.5454545454545454,
+    "recall": 0.5660377358490566,
+    "f1": 0.5555555555555556,
+    "roc_auc": 0.6592564916869045,
+    "pr_auc": 0.4580985052683165
+  },
+  "Bagging (Random Forest)": {
+    "accuracy": 0.7337662337662337,
+    "precision": 0.5967741935483871,
+    "recall": 0.6981132075471698,
+    "f1": 0.6434782608695652,
+    "roc_auc": 0.7898374743134691,
+    "pr_auc": 0.6002872059382953
+  },
+  "Boosting (XGBoost)": {
+    "accuracy": 0.7012987012987013,
+    "precision": 0.5538461538461539,
+    "recall": 0.6792452830188679,
+    "f1": 0.6101694915254238,
+    "roc_auc": 0.7915187745189614,
+    "pr_auc": 0.6614139591213862
+  },
+  "Voting (LR + RF + XGB)": {
+    "accuracy": 0.7337662337662337,
+    "precision": 0.5882352941176471,
+    "recall": 0.7547169811320755,
+    "f1": 0.6611570247933884,
+    "roc_auc": 0.8120679992527555,
+    "pr_auc": 0.6874293204368882
+  },
+  "Stacking (LR + RF + XGB -> LR meta)": {
+    "accuracy": 0.7402597402597403,
+    "precision": 0.589041095890411,
+    "recall": 0.8113207547169812,
+    "f1": 0.6825396825396826,
+    "roc_auc": 0.8049691761628993,
+    "pr_auc": 0.6616447029669693
+  },
+  "_meta": {
+    "best_model": "Voting (LR + RF + XGB)",
+    "baseline_auc": 0.6592564916869045,
+    "best_auc": 0.8120679992527555,
+    "baseline_acc": 0.6883116883116883,
+    "best_acc": 0.7337662337662337,
+    "auc_improvement_pct": 23.179370926608126,
+    "acc_improvement_pct": 6.603773584905654,
+    "n_train": 460,
+    "n_val": 154,
+    "n_test": 154,
+    "trained_seconds": 87.1,
+    "rf_best_params": {
+      "clf__n_estimators": 300,
+      "clf__min_samples_split": 4,
+      "clf__min_samples_leaf": 1,
+      "clf__max_features": "log2",
+      "clf__max_depth": 5,
+      "clf__class_weight": "balanced"
+    },
+    "xgb_best_params": {
+      "clf__subsample": 0.6,
+      "clf__reg_lambda": 1,
+      "clf__n_estimators": 250,
+      "clf__min_child_weight": 3,
+      "clf__max_depth": 3,
+      "clf__learning_rate": 0.01,
+      "clf__colsample_bytree": 1.0
+    },
+    "voting_weights": {
+      "lr": 4,
+      "rf": 0.5,
+      "xgb": 0.5
+    }
+  }
+}
