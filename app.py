@@ -569,18 +569,5 @@ elif page == "6 — Ethics & Limitations":
     deployment could deliberately move the decision threshold to trade
     some precision for even higher recall, given this cost asymmetry.
 
-    ### Human oversight
-    This tool is designed to sit **upstream of a clinician**, never in
-    place of one. Every prediction should route to a confirmatory lab test
-    and clinical judgement — the model narrows *who* gets tested sooner,
-    it never finalizes a diagnosis.
-
-    ### Limits on deployment
-    - Not validated outside the source population — do not deploy as-is
-      to a new demographic without local re-validation.
-    - Trained on 768 records — small by clinical-ML standards; treat as a
-      **proof of concept**, not a production-grade clinical model.
-    - The "live retrain" feature is a demonstration of a continual-learning
-      workflow, not a substitute for periodic, properly governed model
-      revalidation with a clinical/ethics review in a real deployment.
+    
     """)
